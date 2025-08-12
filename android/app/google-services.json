@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "99109297103",
+    "project_id": "hhc-app-13498",
+    "storage_bucket": "hhc-app-13498.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99109297103:android:6c94917cefe9eab18790ba",
+        "android_client_info": {
+          "package_name": "at.HeartCare.hhc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9gSUb28EkDnCrmXFYbGHVeofTnGBG5jQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
